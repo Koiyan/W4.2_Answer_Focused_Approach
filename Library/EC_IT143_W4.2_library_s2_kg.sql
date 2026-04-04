@@ -1,0 +1,3 @@
+-- Answer: Join borrowers and transactions tables using Borrower_id
+-- Group by borrower and count the transactions
+-- Next step: Write the SQL query

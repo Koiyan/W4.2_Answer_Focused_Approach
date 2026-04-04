@@ -1,0 +1,2 @@
+-- Answer: Use SELECT statement with a string literal
+-- Next step: Write the SELECT statement

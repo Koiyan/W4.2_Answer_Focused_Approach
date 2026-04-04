@@ -1,0 +1,3 @@
+-- Answer: Join players and appearances tables using Player_ID
+-- Group by player name and count the rows in appearances
+-- Next step: Write the SQL query
